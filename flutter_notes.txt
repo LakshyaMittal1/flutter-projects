@@ -1,0 +1,29 @@
+okay so in short
+
+if i am making a widget and not a full screen, i don't need to use Scaffold
+
+if i am calling that widget (like rounded_btn) here, it should be placed under Scaffold under the class of main.dart
+
+if i am making a full screen class separately (scaffold) and not custom widget, then i will not place it in scaffold of main.dart, and put it directly after the (home:) in the materialapp of main.dart
+
+but i think it is necessary to use materialApp in both main.dart and the full screen separate dart class 
+
+i have a question, do i need to use materialApp in the widget(custom) like rounded_btn here?
+
+
+----------------------------------------------------------------------
+
+You're absolutely right in your understanding! 🎯
+
+🔹 Summary of When to Use Scaffold and MaterialApp
+✔ For custom widgets (like RoundedButton)
+✅ No need to use Scaffold because it's just a small UI component, not a full screen.
+✅ No need to use MaterialApp because the parent main.dart already has it.
+
+✔ For a full-screen page (like HomeScreen)
+✅ Use Scaffold inside that class to define the layout.
+✅ Do not wrap it in another Scaffold inside main.dart.
+✅ No need to use MaterialApp because main.dart already wraps the app in it.
+
+✔ For main.dart
+✅ Always use MaterialApp because it initializes the app structure.

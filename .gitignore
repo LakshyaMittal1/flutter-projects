@@ -1,0 +1,61 @@
+# -----------------------------
+# 🔥 GLOBAL / OS FILES
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+*.swp
+
+# -----------------------------
+# 🧠 IDE / EDITOR
+# -----------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.vscode/
+
+# -----------------------------
+# 🚀 FLUTTER / DART
+# -----------------------------
+**/build/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub/
+**/pubspec.lock
+
+# -----------------------------
+# 📦 PACKAGE CACHE (just in case)
+# -----------------------------
+.pub-cache/
+
+# -----------------------------
+# 🤖 ANDROID
+# -----------------------------
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# -----------------------------
+# 🍎 iOS
+# -----------------------------
+**/ios/Flutter/.last_build_id
+
+# -----------------------------
+# 🔐 SECRETS / KEYS
+# -----------------------------
+*.jks
+*.keystore
+google-services.json
+key.properties
+
+# -----------------------------
+# 📊 MISC
+# -----------------------------
+coverage/
